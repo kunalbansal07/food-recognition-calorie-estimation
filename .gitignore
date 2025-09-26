@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+
+# Virtual environment
+.venv/
+
+# Data (too large for GitHub)
+data/
+
+# Models (optional: comment this if you want to share trained weights)
+models/*.pth
+
+# Streamlit cache
+.streamlit/
+
